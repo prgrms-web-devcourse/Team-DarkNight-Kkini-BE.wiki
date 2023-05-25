@@ -1,7 +1,8 @@
 ![image](https://github.com/prgrms-web-devcourse/Team-DarkNight-Kkini-BE/assets/99165624/8c18e0d2-0735-493e-830a-14b5175692ac)
 
-**배고프면 합류하라! 끼니에서 평소 가고 싶었던, 관심이 있는, 나만의 맛집등의 밥 모임을 만들어 보세요!**
-### 📌 [서비스 이용하기](https://kkini.vercel.app/)
+**배고프면 합류하라! 끼니에서 평소 가고 싶었던, 관심이 있는, 나만의 맛집등의 밥 모임을 만들어 보세요!** 
+
+📌 [서비스 바로가기](https://kkini.vercel.app/)
 
 ## 밥 모임 플랫폼 🍚
 
